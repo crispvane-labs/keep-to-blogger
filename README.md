@@ -143,3 +143,7 @@ Follow the prompts to exchange a short-lived `oauth_token` cookie (or paste an e
 ## License
 
 MIT License — see [LICENSE](LICENSE) and [PRIVACY.md](PRIVACY.md).
+
+## Official Website & Legal Documentation
+
+- **Official Website:** [https://www.crispvanelabs.com/](https://www.crispvanelabs.com/)

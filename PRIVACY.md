@@ -37,3 +37,7 @@ You can revoke access at any time by:
 1. Revoking the OAuth client in your [Google Account Third-Party Access](https://myaccount.google.com/permissions) settings and Google Cloud Console.
 2. Deleting `blogger_token.json` and `blogger_client_secret.json` from `${PLUGIN_DATA}` (or `~/.config/keep-to-blogger`).
 3. Removing your Master Token entry from your OS credential store (service `keep-to-blogger-mcp`).
+
+## Official Website & Legal Documentation
+
+- **Official Website:** [https://www.crispvanelabs.com/](https://www.crispvanelabs.com/)
